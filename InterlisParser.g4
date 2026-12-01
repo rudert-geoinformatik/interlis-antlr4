@@ -325,7 +325,7 @@ attributePathConst : GT GT (viewableRef MINUS GT)? Name;
 // 3.8.12.2 Linienzug mit Strecken und Kreisbogen als vordefinierte Kurvenstücke
 
 lineType : ( DIRECTED? POLYLINE | SURFACE | AREA | DIRECTED? MULTIPOLYLINE | MULTISURFACE | MULTIAREA )
-        lineForm? controlPoints? intersectionDef? (LINE ATTRIBUTES Name)?;
+        lineForm? controlPoints? intersectionDef?;
 
 lineForm : WITH LPAR lineFormType (COMMA lineFormType)* RPAR;
 
