@@ -108,7 +108,10 @@ attrTypeDef : MANDATORY? (attrType
             | enumeration 
             | (numeric (CIRCULAR)? (LSBR unitRef RSBR)?)
             | (NUMERIC (LSBR unitRef RSBR)))
-            | (BAG | LIST) cardinality? OF restrictedStructureRef
+            | (BAG | LIST) cardinality? OF (restrictedStructureRef
+                                           | enumeration
+                                           | (numeric (CIRCULAR)? (LSBR unitRef RSBR)?)
+                                           | (NUMERIC (LSBR unitRef RSBR)))
             | MANDATORY;
 
 attrType : type
