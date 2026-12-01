@@ -524,7 +524,7 @@ viewDef : VIEW Name
         baseExtensionDef*
         selection*
         EQ
-        viewAttributes?
+        viewAttributes
         constraintDef*
         END Name SEMI;
 
@@ -569,7 +569,7 @@ viewAttributes
     (
       ALL OF Name SEMI
     | attributeDef
-    | Name (LPAR (ABSTRACT | EXTENDED | FINAL | TRANSIENT) (COMMA (ABSTRACT | EXTENDED | FINAL | TRANSIENT))* RPAR)? ASSIGN expression SEMI
+    | Name (LPAR (ABSTRACT | EXTENDED | FINAL | TRANSIENT) (COMMA (ABSTRACT | EXTENDED | FINAL | TRANSIENT))* RPAR)? ASSIGN factor SEMI
     )*;
     
 // 3.16 Représentations graphiques
