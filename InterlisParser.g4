@@ -9,6 +9,7 @@ options { tokenVocab=InterlisLexer; }
 interlis2def
     : (INTERLIS Dec SEMI modeldef*
       | TRANSFER INTERLIS1 SEMI)
+      EOF
     ;
 
 // 3.5 Modèles, thèmes, classes - Modelle, Themen, Klassen

@@ -3,3 +3,4 @@ generated/
 input/
 output/
 .env
+.idea/
