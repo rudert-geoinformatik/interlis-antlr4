@@ -85,8 +85,9 @@ structureDef : STRUCTURE Name
                END Name SEMI;
 
 classRef
-          : INTERLIS DOT REFSYSTEM
+          : INTERLIS DOT (REFSYSTEM | METAOBJECT)
           | INTERLIS DOT (Name | SIGN) (DOT (Name | SIGN))*
+          | METAOBJECT
           | (Name | SIGN) (DOT (Name | SIGN))*
           ;
 
